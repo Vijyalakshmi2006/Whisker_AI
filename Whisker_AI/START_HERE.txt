@@ -1,0 +1,14 @@
+Whisker AI • PUBLIC EDITION
+
+Open the working app in any modern browser
+https://div68143.github.io/Ai-model/
+
+Repository
+https://github.com/Div68143/Ai-model
+
+GitHub revision
+1c8896fdc03f0cd43386174e1d8ac62731ef61dd
+
+See README.md for usage and local setup. The workflow is in .github/workflows.
+
+The cached model and browser libraries are included. Run python start.py.
